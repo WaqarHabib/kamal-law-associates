@@ -221,3 +221,36 @@ footer .fine{color:rgba(247,242,231,.72)}
 form.wa input::placeholder,form.wa textarea::placeholder{color:rgba(247,242,231,.62)}
 summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){figure img{transition:none}figure:hover img{transform:none}.floaters{transition:none}}
+
+/* Emblem card replaces homepage QR; mobile HD hero */
+.emblem-card{background:linear-gradient(180deg,#0d213c,#08182e);border:1px solid rgba(198,162,92,.55);color:#fff;padding:38px 30px;text-align:center;max-width:380px;width:100%}
+.emblem-card img{width:min(190px,55vw);margin:0 auto 22px;display:block}
+.emblem-card .ef{font-family:var(--serif);font-size:31px;line-height:1.1;color:var(--gold2)}
+.emblem-card .es{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.78);font-weight:700;margin-top:12px;line-height:1.7}
+.emblem-card .eactions{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.emblem-card .eactions .btn{justify-content:center;min-height:48px}
+.btn.ghost-dark{border:1px solid rgba(198,162,92,.7);color:#fff;background:transparent}
+@media(min-width:900px){.emblem-card{justify-self:end}}
+@media(max-width:819px){
+  .hero{justify-content:flex-start;padding-top:108px;min-height:100svh}
+  .hero-bg{object-position:center 62%}
+  .hero-shade{background:linear-gradient(180deg,rgba(5,16,31,.86) 0%,rgba(5,16,31,.55) 34%,rgba(5,16,31,.08) 58%,rgba(5,16,31,.55) 86%,var(--navy3) 100%)}
+  .hero .emblem{width:68px;margin-bottom:16px}
+  .hero h1{font-size:clamp(40px,11.5vw,52px)}
+  .hero .sub{font-size:15px;margin-top:16px}
+  .hero-band{margin-top:auto}
+}
+@media(max-width:819px){
+  .hero{padding-top:96px}
+  .hero .emblem{width:54px;margin-bottom:12px}
+  .hero .kicker{font-size:10px;letter-spacing:.24em;white-space:nowrap}
+  .hero h1{font-size:clamp(38px,11vw,48px);max-width:none}
+  .hero .sub{font-size:14px;line-height:1.55;margin-top:14px;max-width:34ch}
+  .hero .actions{flex-wrap:nowrap;margin-top:22px;gap:10px}
+  .hero .actions .btn{flex:1 1 0;padding:13px 8px;font-size:10.5px;letter-spacing:.14em;min-height:48px;text-align:center}
+  .hero-bg{object-position:center 72%}
+  .hero-shade{background:linear-gradient(180deg,rgba(5,16,31,.88) 0%,rgba(5,16,31,.62) 36%,rgba(5,16,31,.05) 60%,rgba(5,16,31,.35) 88%,var(--navy3) 100%)}
+  .hero-band .hb-item:nth-child(2),.hero-band .hb-item:nth-child(3){display:none}
+  .hero-band .wrap{padding-top:14px;padding-bottom:14px}
+}
+.emblem-card img{height:auto;object-fit:contain}

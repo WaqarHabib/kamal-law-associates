@@ -15,7 +15,8 @@
 <meta property="og:url" content="https://kamal-law-associates.vercel.app/">
 <meta property="og:image" content="https://kamal-law-associates.vercel.app/assets/hero-court.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="assets/hero-court-768.webp" imagesrcset="assets/hero-court-768.webp 768w, assets/hero-court-1200.webp 1200w, assets/hero-court-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width:819px)" href="assets/hero-mobile-828.webp" imagesrcset="assets/hero-mobile-828.webp 828w, assets/hero-mobile-1170.webp 1170w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:820px)" href="assets/hero-court-1200.webp" imagesrcset="assets/hero-court-768.webp 768w, assets/hero-court-1200.webp 1200w, assets/hero-court-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="assets/emblem-gold.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +49,10 @@
 
 <main id="main">
 <section class="hero">
-  <img class="hero-bg" src="assets/hero-court-1200.webp" srcset="assets/hero-court-768.webp 768w, assets/hero-court-1200.webp 1200w, assets/hero-court-1600.webp 1600w" sizes="100vw" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+  <picture>
+    <source media="(max-width:819px)" srcset="assets/hero-mobile-828.webp 828w, assets/hero-mobile-1170.webp 1170w" sizes="100vw">
+    <img class="hero-bg" src="assets/hero-court-1200.webp" srcset="assets/hero-court-768.webp 768w, assets/hero-court-1200.webp 1200w, assets/hero-court-1600.webp 1600w" sizes="100vw" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+  </picture>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-content">
     <img class="emblem" src="assets/emblem-gold.png" alt="Peshawar High Court emblem">
@@ -56,7 +60,7 @@
     <h1>Muhammad Mustapha <em>Kamal</em></h1>
     <p class="sub">Advocate High Court. Counsel prepared with discipline, argued with precision, and conducted with complete candour about what the law can and cannot do for your matter.</p>
     <div class="actions">
-      <a class="btn gold" href="https://wa.me/923368022220" target="_blank" rel="noopener">WhatsApp Chambers</a>
+      <a class="btn gold" href="https://wa.me/923368022220" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn ghost" href="/contact">Contact Page</a>
     </div>
   </div>
@@ -204,10 +208,14 @@
           <a class="btn ghost" href="assets/contact.vcf" download>Save Contact</a>
         </div>
       </div>
-      <div class="qr-card reveal">
-        <div class="qt">Scan for the contact page</div>
-        <img src="assets/qr-contact.png" alt="QR code opening the Kamal Law Associates contact page" width="444" height="444" loading="lazy" decoding="async">
-        <div class="qs">Kamal Law Associates</div>
+      <div class="emblem-card reveal">
+        <img src="assets/emblem-gold.png" alt="Peshawar High Court emblem" width="418" height="520" loading="lazy" decoding="async">
+        <div class="ef">Kamal Law Associates</div>
+        <div class="es">Muhammad Mustapha Kamal &middot; Advocate High Court</div>
+        <div class="eactions">
+          <a class="btn gold" href="tel:+923368022220">Call Chambers</a>
+          <a class="btn ghost-dark" href="https://wa.me/923368022220" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </div>
     </div>
   </div>
