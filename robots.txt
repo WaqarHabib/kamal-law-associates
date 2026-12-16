@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kamal-law-associates.vercel.app/sitemap.xml
