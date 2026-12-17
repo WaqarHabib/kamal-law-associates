@@ -254,3 +254,7 @@ summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   .hero-band .wrap{padding-top:14px;padding-bottom:14px}
 }
 .emblem-card img{height:auto;object-fit:contain}
+
+.powered{margin-top:18px;padding-top:16px;border-top:1px solid rgba(198,162,92,.25);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9aa7ba}
+.powered a{color:var(--gold2,#e6c98c);text-decoration:none;font-weight:700}
+.powered a:hover{text-decoration:underline}
