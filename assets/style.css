@@ -129,7 +129,7 @@ figcaption{position:absolute;left:0;bottom:0;background:var(--navy);color:var(--
 .member a.tel span{border-bottom:1px solid var(--gold);padding-bottom:2px}
 @media(min-width:560px){.team-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1024px){.team-grid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:1280px){.team-grid{grid-template-columns:repeat(5,1fr)}.member h3{font-size:24px}}
+@media(min-width:1280px){.team-grid{grid-template-columns:repeat(3,1fr)}.member h3{font-size:24px}}
 
 /* Location */
 .loc-grid{display:grid;grid-template-columns:1fr;gap:clamp(32px,6vw,72px);align-items:center}
